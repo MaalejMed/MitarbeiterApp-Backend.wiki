@@ -16,4 +16,4 @@ swift build -Xlinker -L/usr/local/lib
 
 ## RUN: Xcode
 
-Xcode -> Build -> Library search Paths (/usr/local/lib)
+Xcode -> Build -> Library search Paths: /usr/local/lib
